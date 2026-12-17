@@ -8,7 +8,7 @@
 </head>
 <body>
       
-    <!-- 1. MENU DI SINISTRA -->
+    <!-- 1. MENU DI SINISTRA (Strutturato con Flexbox) -->
     <nav class="menu">
         <div class="menu-row"><div class="label">1</div><div>City in AUGUST</div></div>
         <div class="menu-row"><div class="label">2</div><div>I tre sardi dell'ISIA</div></div>
@@ -21,6 +21,7 @@
 
     <!-- 2. TESTI E DESCRIZIONI -->
     <section class="details-box">
+        <!-- Primo testo inserito per testare gli ingombri del CSS -->
         <div class="details">
             <div class="desc-row"><div class="label">text</div><div class="value">For the "City in August" photography project, the deliberate choice was made to spend a week in Vienna in August 2025 armed only with a Kodak disposable camera limited to 27 exposures. This analog constraint forced a slower, more intentional approach to capturing the urban landscape...</div></div>
             <div class="meta-row"><div class="label">team</div><div>Anna-Chiara Marsili</div></div>
@@ -29,17 +30,15 @@
         </div>
     </section>
 
-    <!-- 3. GALLERIA PRINCIPALE -->
+    <!-- 3. GALLERIA PRINCIPALE (Colonna di destra scorrevole) -->
     <main class="gallery">
-        <div>
-            <div class="photo-group">
-                <img src="./img/city-in-august/city-in-august-01.jpg" alt="City in August 1">
-                <img src="./img/city-in-august/city-in-august-02.jpg" alt="City in August 2">
-            </div>
-            <div class="photo-group">
-                <img src="./img/tre-sardi-isia/tre-sardi-isia-01.jpg" alt="I tre sardi 1">
-                <img src="./img/tre-sardi-isia/tre-sardi-isia-02.jpg" alt="I tre sardi 2">
-            </div>
+        <div class="photo-group">
+            <img src="./img/city-in-august/city-in-august-01.jpg" alt="City in August 1">
+            <img src="./img/city-in-august/city-in-august-02.jpg" alt="City in August 2">
+        </div>
+        <div class="photo-group">
+            <img src="./img/tre-sardi-isia/tre-sardi-isia-01.jpg" alt="I tre sardi 1">
+            <img src="./img/tre-sardi-isia/tre-sardi-isia-02.jpg" alt="I tre sardi 2">
         </div>
     </main>
 
